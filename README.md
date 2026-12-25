@@ -2,7 +2,7 @@
 
 Audio clips for the 拼音小测 (pinyin quiz) in the `primary-school-chinese-teacher` skill: one clip per 例句 in its question bank, ready to send in WhatsApp.
 
-**This is not MOE syllabus.** The sentences are classroom practice written for the quiz, and the voice is machine-generated.
+**This is not MOE syllabus.** The sentences are classroom practice: some are taken from Singapore primary school exam questions (no school is named), the rest written for the quiz. The voice is machine-generated.
 
 ## Layout
 
@@ -23,4 +23,4 @@ https://raw.githubusercontent.com/shadowandy/pinyin-quiz-audio/main/%E8%A6%81%E6
 
 ## Regenerating
 
-Everything here except this README is generated. In the skill's source repo this folder is a clone of this one; regenerate there with `tools/generate_quiz_audio.py` (`--word <词语> --force` to remake one word), then commit and push.
+Everything here except this README is generated. In the skill's source repo this folder is a clone of this one; regenerate there with `tools/generate_quiz_audio.py`, which remakes any clip whose sentence changed (`--word <词语> --force` to remake one word regardless), then commit and push.
