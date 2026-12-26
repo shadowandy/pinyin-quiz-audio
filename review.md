@@ -65,3 +65,4 @@ These question clips were voiced in separate parts because a word boundary strad
 - 放弃-3-q.mp3: 放弃 in 「妈妈鼓励我，叫我不要放弃，我一直练习到很晚，早上才会睡不醒的。」
 - 辛苦-1-q.mp3: 辛苦 in 「为了赚钱养家，他每天辛苦地工作。」
 - 嘴唇-2-q.mp3: 嘴唇 in 「天气寒冷，老人冷得嘴唇不停地抖动。」
+- 故事-1-q.mp3: 故事 in 「每天晚上睡觉前，妈妈都会给我讲一个故事。」
